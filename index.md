@@ -14,6 +14,7 @@ A Japanese version is here.→[日本語版](https://masataka123.github.io/blog3
 - We split the paper posted in July into two papers and improved the results. 
 1.  [The Miyaoka-Yau inequality and the delta invariant for Fano varieties I -klt Fano case-](https://arxiv.org/abs/2607.25181)
 2.  [The Miyaoka-Yau inequality and the delta invariant for Fano varieties II -soliton case-](https://arxiv.org/abs/2610.38137)
+
 Both are joint works with Tomoyuki Hisamoto (Nagoya University).
 
 ## **OpenAI Math Digest**
