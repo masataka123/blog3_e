@@ -22,6 +22,12 @@ I created [OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/
 I thought it made sense to have AI explain papers written by AI, so all the explanations are written by AI.
 If you’d like to get a feel for how the papers connect and how the proofs work, please take a look.
 
+
+## **IwaXiv**
+
+I’d like to bring my works, such as AI-papers, notes, comics, apps, in one place, [IwaXiv](https://masataka123.github.io/IwaXiv/). 
+I modeled IwaXiv on Jihao Liu’s [LiuXiv](https://masataka123.github.io/IwaXiv/en/).
+
 <!--
 - I will give a talk at the [Workshop on Fano Varieties](https://bicmr.pku.edu.cn/content/show/17-3569.html) to be held at Peking University on June 23-27, 2025. 
 - On 13th--15th December 2024, we will hold a workshop: [Winter seminar of Several Complex Variables in 2024](https://masataka123.github.io/2024scvwinter/)
