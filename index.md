@@ -26,7 +26,7 @@ If you’d like to get a feel for how the papers connect and how the proofs work
 ## **IwaXiv**
 
 I’d like to bring my works, such as AI-papers, notes, comics, apps, in one place, [IwaXiv](https://masataka123.github.io/IwaXiv/en/). 
-I modeled IwaXiv on Jihao Liu’s [LiuXiv](https://masataka123.github.io/IwaXiv/en/).
+I modeled IwaXiv on Jihao Liu’s [LiuXiv](https://jihaoliu.org/liuxiv.html).
 
 <!--
 - I will give a talk at the [Workshop on Fano Varieties](https://bicmr.pku.edu.cn/content/show/17-3569.html) to be held at Peking University on June 23-27, 2025. 
