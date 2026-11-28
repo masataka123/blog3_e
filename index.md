@@ -9,7 +9,7 @@ A Japanese version is here.→[日本語版](https://masataka123.github.io/blog3
 
 
 ## **News**
-- I created  [OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/en/) to provide an overview of the papers in the OpenAI Research Catalog, which OpenAI announced on October 7. 
+- I created  [OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/en/) to provide an overview of the papers in the OpenAI Research Catalog, which OpenAI announced on October 7. There’s also an [English version of comics](https://masataka123.github.io/OpenAI-Math-Digest/comics/en/).
 - I will talk in  [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/Japan-California-AG-Meeting).
 - We split the paper posted in July into two papers and improved the results. Both are joint works with Tomoyuki Hisamoto (Nagoya University).
 1.  [The Miyaoka-Yau inequality and the delta invariant for Fano varieties I -klt Fano case-](https://arxiv.org/abs/2607.25181)
@@ -22,6 +22,7 @@ I created [OpenAI Math Digest](https://masataka123.github.io/OpenAI-Math-Digest/
 I thought it made sense to have AI explain papers written by AI, so all the explanations are written by AI.
 If you’d like to get a feel for how the papers connect and how the proofs work, please take a look.
 
+There’s also an [English version of comics](https://masataka123.github.io/OpenAI-Math-Digest/comics/en/), but the translation from Japanese is a bit awkward, so it’s hard to read. I recommend the Japanese version.
 
 ## **IwaXiv**
 
