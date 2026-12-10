@@ -47,7 +47,7 @@ So I do not answer emails asking to be my student. (I receive a lot of such emai
 We have [an entrance exam](http://www.math.sci.osaka-u.ac.jp/inshi/) every year for the Master’s program, so please take the exam.
 
 <!--- - I study the structures of complex projective manifolds whose tangent bundles are "positive" (such as nef, big, pseudo-effective, and so on) and the morphisms between smooth projective varieties by using singular Hermitian metrics. -->
-![](https://masataka123.github.io/blog3_e/picture/6.jpg )
+![](https://masataka123.github.io/blog3_e/picture/7.jpeg)
 
 ## **Information**
 - I'm majoring in complex geometry, algebraic geometry, and several complex variables.
