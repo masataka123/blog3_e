@@ -5,6 +5,10 @@ permalink: /works/
 title: Projects
 ---
 
+## [IwaXiv](https://masataka123.github.io/IwaXiv/en/)
+
+My personal archive of notes, surveys, apps, comics and math puzzles, listed by publication date.
+
 ## Paper Digests
 
 - [Geometry Paper Digest](https://masataka123.github.io/geometry-paper-digest/) (in Japanese)

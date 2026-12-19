@@ -31,6 +31,8 @@ title: Papers & Preprints
 
 - Tomoyuki Hisamoto, Masataka Iwai 'The Miyaoka-Yau inequality and the delta invariant for Fano varieties II -soliton case-' [arXiv](https://arxiv.org/abs/2610.38137)
 
+- Masataka Iwai 'An exposition of Kobayashi’s canonical ampleness conjecture' [arXiv](https://arxiv.org/abs/2611.35597)
+
 
 # **Papers and preprints in other fields**
 - Masataka Iwai. ‘地震発生の新しい統計則に関する数理的研究.’ 数理科学実践研究レター(Japanese). [Article link](https://www.ms.u-tokyo.ac.jp/lmsr/pdf/2019-6.pdf)

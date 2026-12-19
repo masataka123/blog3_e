@@ -7,7 +7,8 @@ title: Talks & Conferences
 
 # **Schedule**
 
-- I will talk in  [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/Japan-California-AG-Meeting) at UCLA in 22th-26th, March ,2026.
+- I will speak at the [Japan–California Algebraic Geometry Meeting](https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027) at UCLA, March 22–26, 2027.
+- I am co-organizing [Complex Geometry of the Canonical Bundle](https://sites.google.com/view/cplxbdle/) (website in Japanese) in Hiroshima, October 18–20, 2027, in honor of Professor Shigeharu Takayama’s 60th birthday.
 
 # **Talks**
 
@@ -22,7 +23,7 @@ title: Talks & Conferences
 28. 'On minimal projective manifolds with vanishing second Chern classes', [2023 Pacific Rim Complex & Symplectic Geometry Conference](https://2023prcsg.casconf.cn/page/1625378116333604865), SIENA NARADA GRAND HOTEL(Qingtian Country, Lishui City, Zhenjiang Province),  July, 2023. [PDF](https://masataka123.github.io/blog3/pdf/2023_07_26_PacificRim.pdf)
 29. 'Positivity of tangent sheaves of projective klt varieties'  [The 29th Symposium on Complex Geometry](https://u-lab.my-pharm.ac.jp/~noda/cnf/kanazawa29e.html), Shiinoki Cultural Complex, Ishikawa Prefecture, 4th--8th December 2023. [PDF](https://masataka123.github.io/blog3/pdf/2023_12_05_29thSymposium_CG.pdf)
 30. 'Positivity of tangent sheaves of projective klt varieties' [Young Perspectives on Algebraic Geometry](http://www.jliumath.com/conferences/2023PAG.html), Academy of Mathematics and Systems Science, Chinese Academy of Sciences. 9th--11th December 2023.
-31. ''Complex projective manifolds satisfying Miyaoka's equality' [SCV, CR geometry and Dynamics](https://math.univ-cotedazur.fr/~stolo/conf/SCVCRDyn24.html), RIMS. 25th--29th November 2024.
+31. ''Complex projective manifolds satisfying Miyaoka's equality' [SCV, CR geometry and Dynamics](https://www.kurims.kyoto-u.ac.jp/kyoten/ja/files/kyodo_report_2024.pdf#page=176), RIMS. 25th--29th November 2024.
 32. "Condensed sets and topological spaces (Commentary on Scholz's Lecture Notes, Chapter 2, Appendix)" [Condensed mathematics Workshop](https://sites.google.com/view/condmathomu/home) Osaka Metropolitan University, February, 2025 [PDF (In Japanese)](https://masataka123.github.io/blog3/pdf/2025_02_18_Condensed_Mathmatics_talk.pdf)
 33. "The inequality of Chern classes and structure theorem", [Annual Meeting of Mathematics Society in Japan 2025](https://www.mathsoc.jp/activity/meeting/waseda25mar/index.html) Special talk in the sectional meeting on function theory, Waseda University, March, 2025. [Abstract](https://masataka123.github.io/blog3/pdf/2025_01_日本数学会_homepage.pdf) (Japanese)
 34. "Inequalities for the second Chern class and structure theorems" [Workshop on Fano Varieties](https://bicmr.pku.edu.cn/content/show/17-3569.html), Peking University, June, 2025. 
@@ -71,6 +72,7 @@ title: Talks & Conferences
 15. "Inequalities for the second Chern class -Miyaoka-Yau inequality and Miyaoka's inequality-" [AG seminar](http://www4.math.sci.osaka-u.ac.jp/sembbs2/announce.cgi) the University of Osaka. December,  2025
 16. "Inequalities for the second Chern class and the structure theorem.-Miyaoka-Yau inequality and Miyaoka's inequality-” Tohoku University, May, 2026.
 17. "The Miyaoka-Yau inequality and the delta invariant for Fano varieties " [Birational Geometry Seminar 2026](https://www.math.ucla.edu/~jmoraga/BGS2026), online (UCLA), September, 2026.
+18. "Fano多様体のMiyaoka–Yau不等式 -delta不変量とKähler-Ricci soliton-" (in Japanese), Geometry Seminar, Nagoya University, November 5, 2026.
 
 
 ### **Apr. 2018--Mar. 2022**
@@ -103,9 +105,10 @@ Fukuoka Institute of Technology. May, 2025. (with E. Inoue, Y. Kusakabe, T. Nose
 15. "Study group on CR manifolds" Osaka Metropolitan University. September, 2026.  (with Y. Kusakabe, S. Matsumoto, Y. Suzuki, R. Murakami) [Link](https://masataka123.github.io/CR_manifold_2026/) 
 16. "AI for Math at Osaka" the University of Osaka. February 6--10, 2027. (with Y. Matsuzawa, S. Wakatsuki) [Link](https://sites.google.com/view/ai-for-math-at-osaka/home)
 17. "Workshop on Algebraic Geometry, Complex Geometry, and Several Complex Variables in Osaka 2027" The University of Osaka. February 11--13, 2027.  (with O. Fujino) [Link](https://masataka123.github.io/AGCGSCV_Osaka_2027/)
+18. "Complex Geometry of the Canonical Bundle", JMS Aster Plaza, Hiroshima, October 18–20, 2027. (with other former students of Prof. Shigeharu Takayama) [Website in Japanese](https://sites.google.com/view/cplxbdle/)
 
 ## **Seminar**
-1. "Geometry Seminar in Osaka University" Osaka University, 2023--2024.  [2023](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rirekiThisY.cgi) [2024](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2024)
+1. "Geometry Seminar in Osaka University" Osaka University, 2023--2024.  [2023](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2023) [2024](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2024)
 2. "Geometry Seminar in the University of Osaka" the University of Osaka, 2025--2026 (with S. Hamanaka, Y. Matsumoto) [2025](http://www4.math.sci.osaka-u.ac.jp/sembbs2/rireki.cgi?Y=2025)
 3. "Geometry Seminar in the University of Osaka" the University of Osaka, 2026-- (with K. Tashiro, Y. Matsumoto)
 

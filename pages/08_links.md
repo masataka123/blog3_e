@@ -8,7 +8,7 @@ title: Links
 
 ## Collaborator
 - [Shin-ichi Matsumura](https://sites.google.com/view/math-matsumura/home)
-- [Genki Hosono](https://genki-hosono.github.io/math/)
+- Genki Hosono<!-- [Genki Hosono](https://genki-hosono.github.io/math/) -->
 - [Sho Ejiri](https://researchmap.jp/shoejiri?lang=en)
 - [Chen Jiang](https://chenjiangfudan.github.io/home/)
 - [Haidong Liu](https://sites.google.com/view/liuhaidong/home?authuser=0)
@@ -27,8 +27,8 @@ title: Links
 - [Tomoyuki Hisamoto](https://sites.google.com/view/t-hisamoto/)
 - [Takayuki Koike](https://tkoike.com)
 - [Ryosuke Nomura](https://sites.google.com/site/ryosukenomuramath/)
-- [Genki Hosono](https://genki-hosono.github.io/math/)
-- [Eiji Inoue](http://ithems-members.riken.jp/eijinoe/home.html)
+- Genki Hosono<!-- [Genki Hosono](https://genki-hosono.github.io/math/) -->
+- [Eiji Inoue](https://www.math.kyoto-u.ac.jp/en/people/profile/eiji.inoue)
 - [Takahiro Inayama](https://sites.google.com/view/takahiro-inayama-webpage/home)
 - [Yuta Watanabe](https://sites.google.com/view/yuta-watanabe-math-webpage)
 - Yongpan Zou
@@ -43,7 +43,7 @@ title: Links
 
 ## Condensed mathematics seminar (2024)
 
-- [Yohsuke Matsuzawa](https://sites.google.com/brown.edu/yohsukematsuzawa/home)
+- [Yohsuke Matsuzawa](https://sites.google.com/view/yohsukematsuzawa/top)
 - [Makoto Enokizono](https://sites.google.com/site/enokizono000makoto/home)
 - [Kenta Hashizume](https://sites.google.com/view/hashizumekenta/)
 
@@ -57,8 +57,8 @@ title: Links
 - [Masaru Nagaoka](https://researchmap.jp/masaru_nagaoka)
 - [Takahiro Saito](https://www.math.chuo-u.ac.jp/~takahiro/)
 - [Hokuto Konno](https://www.ms.u-tokyo.ac.jp/~konno/eng_index.html)
-- [Keita Mikami](http://ithems-members.riken.jp/mikami/)
-- [Michiya Mori](https://www.ms.u-tokyo.ac.jp/~mmori/index.html)
+- [Keita Mikami](https://kmikami1022.github.io/keitamikami.github.io/index.html)
+- [Michiya Mori](https://www.eng.niigata-u.ac.jp/~mori/index.html)
 - [Tomohiro Hayase](https://thayafluss.notion.site/main)
 
 ## The University of Osaka (Since 2022)
