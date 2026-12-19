@@ -17,3 +17,4 @@ I established several inequalities involving the second Chern class, such as Miy
 
 I also wrote more details on [my staff page](http://www.math.sci.osaka-u.ac.jp/eng/staff_iwai.html) in the University of Osaka.
 
+[Research in Comics (in Japanese)](/blog3/sub0/#漫画で見る岩井の研究)

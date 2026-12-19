@@ -1479,3 +1479,48 @@
 - Noah「What if we made this/diagram move?」
 - Rei「It’s moving already./Look, bottom right.」
 - [Game of Life](/blog3_e/sub4/conway/)
+
+### Klaus × Riefe
+
+- Klaus「What does Prof. Iwai/study?」
+- Riefe「I can show you/in eight panels!」
+- [Research (in Japanese)](/blog3/sub0/#漫画で見る岩井の研究)
+
+### Rei × Riefe
+
+- Rei「Can I eat this/doughnut?」
+- Riefe「Wait! I’m using it/to explain genus!」
+- [Research (in Japanese)](/blog3/sub0/#漫画で見る岩井の研究)
+
+### Noah × Eric
+
+- Noah「Can curvature tell us/the shape of a space?」
+- Eric「That’s Prof. Iwai’s/specialty.」
+- [Research (in Japanese)](/blog3/sub0/#漫画で見る岩井の研究)
+
+### Riefe
+
+- Riefe「I drew a comic about/Prof. Iwai’s research!」
+- [Research (in Japanese)](/blog3/sub0/#漫画で見る岩井の研究)
+
+### Klaus × Riefe
+
+- Klaus「How did the two of us/come to be?」
+- Riefe「It all started with/AI and math!」
+- [AI & Math (in Japanese)](/blog3/sub6/AI_stand/#aiで何が変わった)
+
+### Allen × Sanae
+
+- Allen「You’d let AI help/with research?」
+- Sanae「I hear Prof. Iwai/already does.」
+- [AI & Math (in Japanese)](/blog3/sub6/AI_stand/#aiで何が変わった)
+
+### Klaus
+
+- Klaus「Shall we see how/Prof. Iwai uses AI?」
+- [AI & Math (in Japanese)](/blog3/sub6/AI_stand/#aiで何が変わった)
+
+### Riefe
+
+- Riefe「Doing math with AI?/I asked Prof. Iwai!」
+- [AI & Math (in Japanese)](/blog3/sub6/AI_stand/#aiで何が変わった)
