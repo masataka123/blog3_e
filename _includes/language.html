@@ -14,8 +14,9 @@
       {%- assign alternate = '/sub6/' | append: parts[2] | append: '/' -%}
     {%- endif -%}
 {%- endcase -%}
+{%- assign alternate = page.alternate_url | default: alternate -%}
 {%- if alternate -%}
-  <a class="language" lang="ja" hreflang="ja" href="/blog3{{ alternate }}">日本語</a>
+  <a class="language" lang="ja" hreflang="ja" href="/blog3{{ alternate | escape }}">日本語</a>
 {%- elsif page.url == '/sub4/2_door/' -%}
   <span class="language-only" lang="ja">日本語のみ</span>
 {%- else -%}
