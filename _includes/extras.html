@@ -1,0 +1,82 @@
+{% case page.section %}
+  {% when 'works' %}
+    {% assign guide_left = '04' %}
+    {% assign guide_right = '02' %}
+    {% assign name_left = 'Riefe' %}
+    {% assign name_right = 'Klaus' %}
+  {% when 'others' %}
+    {% assign guide_left = '07' %}
+    {% assign guide_right = '15' %}
+    {% assign name_left = 'Sanae' %}
+    {% assign name_right = 'Allen' %}
+  {% when 'links' %}
+    {% assign guide_left = '16' %}
+    {% assign guide_right = '01' %}
+    {% assign name_left = 'Rei' %}
+    {% assign name_right = 'Nina' %}
+  {% when 'puzzles' %}
+    {% assign guide_left = '11' %}
+    {% assign guide_right = '06' %}
+    {% assign name_left = 'Noah' %}
+    {% assign name_right = 'Eric' %}
+{% endcase %}
+
+{% if guide_left %}
+  <aside class="page-guides" aria-label="{{ name_left }} and {{ name_right }}">
+    <img src="{{ '/assets/portraits/' | append: guide_left | append: '.svg' | relative_url }}" width="104" height="104" alt="{{ name_left }}">
+    {% case page.section %}
+      {% when 'works', 'others' %}
+        {% comment %}トップの同じ二人の会話を共用する。{% endcomment %}
+        {% capture dialogue %}{% include dialogue.md %}{% endcapture %}
+        {% assign pair = '### ' | append: name_left | append: ' × ' | append: name_right %}
+        {% if dialogue contains pair %}
+          {% comment %}同じ二人の会話が複数あれば、最初の場面を使う。{% endcomment %}
+          {% assign appearances = dialogue | split: pair %}
+          {% assign lines = appearances[1] | split: '###' | first | split: '「' %}
+          <div class="guide-talk">
+            {% for line in lines offset:1 limit:2 %}
+              <span>{{ line | split: '」' | first | escape | replace: '/', '<br>' }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% when 'links' %}
+        <div class="guide-search" role="search" hidden>
+          <label for="links-query">Filter links</label>
+          <input id="links-query" type="search" placeholder="Name, field or keyword" aria-controls="markdown">
+          <div>
+            <output for="links-query"></output>
+            <button type="button" hidden>Clear</button>
+          </div>
+        </div>
+      {% when 'puzzles' %}
+        <button type="button" id="random-puzzle" hidden>Random puzzle</button>
+    {% endcase %}
+    <img src="{{ '/assets/portraits/' | append: guide_right | append: '.svg' | relative_url }}" width="104" height="104" alt="{{ name_right }}">
+  </aside>
+{% endif %}
+
+{% comment %}sub4/数字_名前/index.md の番号から前後の問題を探す。{% endcomment %}
+{% assign parts = page.path | split: '/' %}
+{% if parts[0] == 'sub4' and parts[2] == 'index.md' %}
+  {% assign number = parts[1] | split: '_' | first | plus: 0 %}
+  {% if number > 0 %}
+    {% assign before = number | minus: 1 %}
+    {% assign after = number | plus: 1 %}
+    {% comment %}The old copy of puzzle 2 is in Japanese only.{% endcomment %}
+    {% if before == 2 %}{% assign before = 1 %}{% endif %}
+    {% if after == 2 %}{% assign after = 3 %}{% endif %}
+    {% for item in site.pages %}
+      {% assign path_parts = item.path | split: '/' %}
+      {% if path_parts[0] == 'sub4' and path_parts[2] == 'index.md' %}
+        {% assign n = path_parts[1] | split: '_' | first | plus: 0 %}
+        {% if n == before and n > 0 %}{% assign prev_puzzle = item.url %}{% endif %}
+        {% if n == after %}{% assign next_puzzle = item.url %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    <nav class="puzzle-nav" aria-label="Math puzzles">
+      {% if prev_puzzle %}<a href="{{ prev_puzzle | relative_url }}">← Previous</a>{% endif %}
+      <a class="puzzle-list" href="{{ '/sub4/' | relative_url }}">All puzzles</a>
+      {% if next_puzzle %}<a href="{{ next_puzzle | relative_url }}">Next →</a>{% endif %}
+    </nav>
+  {% endif %}
+{% endif %}

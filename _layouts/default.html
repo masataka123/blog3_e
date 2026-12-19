@@ -1,100 +1,103 @@
 <!doctype html>
-<!---
-  this default.html is based on 
-    https://github.com/pages-themes/dinky--->
-
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    {% seo %}
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
-     <link type="text/css" rel="stylesheet" href="{{ '/assets/css/prmenu.css' | relative_url }}" />
-                                   
-    <style>
-  <style type="text/css">
-body,td,th {font-family:"ＭＳ Ｐ明朝", "細明朝体", "ヒラギノ明朝 Pro W3";font-size:18px;}
-    </style>
-    </head>
-  <body>
-    <!------------ メニューバー ------------->
-     <!--
-    <script src="{{ '/assets/js/jquery-3.2.1.min.js' | relative_url }}"></script>
-    <script src="{{ '/assets/js/jquery.prmenu.min.js' | relative_url }}"></script>
-    <script>
-      $(document).ready(function(){
-      $('#top-menu').prmenu();
-      });
-    </script>
-    <ul id="top-menu">
-      <li><a href="{{ '/' | relative_url }}">トップページ</a></li>
-      <li><a href="#">メニュー #2</a>
-	<ul>
-	  <li><a href="https://www.ibm.com/cloud-computing/jp/ja/">IBM Cloud</a></li>
-	  <li><a href="#">サブアイテム</a>
-            <ul>
-              <li><a href="{{ '/sub1' | relative_url }}">サブアイテム #2-2-1</a></li>
-              <li><a href="{{ '/sub2' | relative_url }}">サブアイテム #2-2-2</a></li>
-              <li><a href="{{ '/sub3' | relative_url }}">サブアイテム #2-2-3</a></li>
-            </ul>
-	  </li>
-	  <li><a href="https://qiita.com/MahoTakara">Qiita @MahoTakara</a></li>
-	</ul>
-      </li>
-      <li><a href="https://kubernetes.io/">Kubernetes Home page</a></li>
-      <li><a href="#">メニュー #4</a>
-	<ul>
-	  <li><a href="#">アイテム #4-1</a></li>
-	  <li><a href="#">アイテム #4-2</a>
-            <ul>
-              <li><a href="#">サブアイテム #4-2-1</a></li>
-              <li><a href="#">サブアイテム #4-2-2</a></li>
-              <li><a href="#">サブアイテム #4-2-3</a></li>
-            </ul>
-	  </li>
-	  <li><a href="#">アイテム #4-3</a></li>
-	</ul>
-      </li>
-      <li><a href="#">メニュー #5</a></li>
-    </ul>
-    -->
-    <!------------ メニューバー ------------->
-    
-
-    <div class="wrapper">
-
-      <!-- ヘッド 
-      <header>
-        <h1 class="header">岩井雅崇</h1>
-      </header>
-      -->
-      
-      <!-- サブ・ディレクトリへのリンク -->
-      <sidemenu>
-	<ul>
-	  <li class="sidemenu"><a href="{{ '/' | relative_url }}">Home/Access</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub1' | relative_url }}">Curriculum Vitae</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub2' | relative_url }}">Papers/Preprints/note </a></li>
-	  <li class="sidemenu"><a href="{{ '/sub3' | relative_url }}">Talks/Organizing</a></li>
-	  <li class="sidemenu"><a href="{{ '/sub5' | relative_url }}">Links </a></li>
-	  <li class="sidemenu"><a href="{{ '/sub4' | relative_url }}">Puzzles/Others </a></li>
-        <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a> using the Dinky theme</p>
-        <p><big><a class="buttons github" href="{{ site.github.repository_url }}">View On GitHub</a><big></p>
-	</ul>
-      </sidemenu>
-      <!--  Markdown の本体 -->
-      <section>
-	{{ content }}
-      </section>
-      <footer>
-      <!--
-        <p>Hosted on <a href="https://pages.github.com">GitHub Pages</a> using the Dinky theme</p>
-        <p><big><a class="buttons github" href="{{ site.github.repository_url }}">View On GitHub</a><big></p>
-        -->
-      </footer>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% assign revision = site.time | date: '%s' %}
+  {% include legacy.html %}
+  {% assign section = page.section | default: 'article' %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ revision }}">
+  {% if section == 'home' %}
+    <link rel="stylesheet" href="{{ '/assets/css/tree.css' | relative_url }}?v={{ revision }}">
+    <script defer src="{{ '/assets/js/tree.js' | relative_url }}?v={{ revision }}"></script>
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/extras.css' | relative_url }}?v={{ revision }}">
+  <script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ revision }}"></script>
+  <script defer src="{{ '/assets/js/extras.js' | relative_url }}?v={{ revision }}"></script>
+</head>
+<body id="top" data-section="{{ section }}">
+  <a class="skip" href="#markdown">Skip to content</a>
+  <header class="toolbar{% if section == 'home' %} over-intro{% endif %}">
+    {% unless section == 'home' %}<a class="signature" href="{{ '/' | relative_url }}">Masataka Iwai</a>{% endunless %}
+    <div class="tools">
+      {% unless section == 'home' %}{% include language.html %}{% endunless %}
+      <a id="toc-link" href="#toc" hidden>Contents</a>
+      <details id="menu">
+        <summary><span class="bars" aria-hidden="true"></span>Menu</summary>
+        <div class="menu-sheet">
+          <nav id="site-menu" aria-label="Site navigation">
+            {% capture tree_links %}{% include menu.md %}{% endcapture %}
+            {% assign menu_html = tree_links | markdownify | replace: ' id="', ' data-id="' %}
+            {{ menu_html }}
+          </nav>
+          <div class="menu-foot">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/' | relative_url }}#news">News</a>
+            <a href="{{ '/' | relative_url }}#students">Prospective Students</a>
+            <a href="{{ '/sub1/' | relative_url }}#access">Access &amp; Lunch Map</a>
+            {% if section == 'home' %}<a lang="ja" href="/blog3/">日本語版</a>{% endif %}
+          </div>
+        </div>
+      </details>
+      <a class="to-top" href="#top"><span aria-hidden="true">↑</span> Top</a>
     </div>
-    
-  </body>
+  </header>
+
+  {% assign body = content | strip
+    | replace: 'href="https://masataka123.github.io/blog3/', 'href="/blog3/'
+    | replace: 'href="https://masataka123.github.io/blog3_e/', 'href="/blog3_e/'
+    | replace: 'src="https://masataka123.github.io/blog3_e/', 'src="/blog3_e/'
+    | replace: 'src="https://masataka123.github.io/blog3/', 'src="/blog3/' %}
+  <main id="content">
+    {% if section == 'home' %}
+      {% comment %}見出しと最初の段落を木の上へ。所属などは下の基本情報をそのまま参照する。{% endcomment %}
+      {% assign intro = body | split: '</p>' | first | append: '</p>' %}
+      {% assign name = intro | split: '</h1>' | first | append: '</h1>' %}
+      <div class="intro">
+        {{ name }}
+        <div class="bio">
+          {%- assign facts = body | split: '<li>' -%}
+          {%- assign labels = "Affiliation,Position,Major" | split: ',' -%}
+          {%- for key in labels -%}
+            {%- assign prefix = key | append: ': ' -%}
+            {%- for fact in facts -%}
+              {%- assign label = fact | split: '</li>' | first -%}
+              {%- if label contains prefix -%}<span>{{ label | remove_first: prefix | strip_html | remove: " Link" }}</span>{% break %}{%- endif -%}
+            {%- endfor -%}
+          {%- endfor -%}
+        </div>
+        {{ intro | remove_first: name }}
+      </div>
+      {% include tree.html %}
+      {% assign body = body | remove_first: intro
+        | replace: '<h2 id="home">', '<h2 id="home"><span id="contact"></span>'
+        | replace: '<h2 id="prospective-students">', '<h2 id="prospective-students"><span id="students"></span>' %}
+    {% else %}
+      {% if section == 'lectures' %}
+        {% assign body = body | replace_first: '<h2 ', '<h1 ' | replace_first: '</h2>', '</h1>' %}
+      {% elsif section == 'notes' %}
+        {% assign body = body | replace_first: '<strong>Note</strong>', '<strong>Note</strong> <span class="author">by Masataka Iwai</span>' %}
+      {% endif %}
+      {% if section == 'profile' or section == 'others' or section == 'links' or section == 'puzzles' or section == 'article' or section == 'lectures' %}
+        {% assign start = body | slice: 0, 3 %}
+        {% if start == '<h1' %}
+          {% assign heading = body | split: '</h1>' | first | append: '</h1>' %}
+          <div class="page-heading">{{ heading }}</div>
+          {% assign body = body | remove_first: heading %}
+        {% endif %}
+      {% else %}
+        <div class="page-heading"><h1>{{ page.title }}</h1></div>
+      {% endif %}
+      {% include extras.html %}
+    {% endif %}
+    <nav id="toc" aria-label="On this page" hidden></nav>
+    <div id="markdown"{% if page.url == '/sub4/2_door/' %} lang="ja"{% endif %}>{{ body }}</div>
+  </main>
+  <footer class="end">
+    <a href="{{ '/' | relative_url }}">Masataka Iwai</a>
+    <a lang="en" href="{{ site.github.repository_url | default: 'https://github.com/masataka123/blog3_e' }}">View On GitHub</a>
+    <a href="#top">↑ Top</a>
+  </footer>
+</body>
 </html>

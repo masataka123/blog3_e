@@ -1,0 +1,34 @@
+{% if page.section == 'home' or page.section == 'profile' or page.section == 'publications' or page.section == 'puzzles' %}
+<script>
+// Follow bookmarks only for headings moved from this page.
+(() => {
+  {% if page.section == 'home' %}
+  const moved = new Map([["information", "sub0/"], ["access", "sub1/"]]);
+  {% elsif page.section == 'profile' %}
+  const moved = new Map([
+    "teaching", "2026", "2025", "2024", "2023", "2022", "2020-2021", "teaching-assistant-2015-2019"
+  ].map(id => [id, "../teaching/"]));
+  {% elsif page.section == 'publications' %}
+  const moved = new Map(["note", "notes-written-by-chatgpt"].map(id => [id, "../notes/"]));
+  {% else %}
+  const moved = new Map([
+    "others", "geometry-paper-digest", "photo", "programming"
+  ].map(id => [id, "../others/"]));
+  {% endif %}
+  function followOldLink() {
+    let id;
+    try {
+      id = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+    } catch {
+      return;
+    }
+    const target = moved.get(id);
+    if (!target) return;
+    const file = location.protocol === "file:" ? "index.html" : "";
+    location.replace(target + file + location.search + "#" + encodeURIComponent(id));
+  }
+  followOldLink();
+  window.addEventListener("hashchange", followOldLink);
+})();
+</script>
+{% endif %}

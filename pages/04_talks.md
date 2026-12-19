@@ -1,3 +1,9 @@
+---
+layout: default
+section: talks
+permalink: /sub3/
+title: Talks & Conferences
+---
 
 # **Schedule**
 
